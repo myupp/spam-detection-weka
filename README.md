@@ -34,9 +34,10 @@ SVM achieved the best reported performance. ZeroR detected no spam, demonstratin
 | [spambase.arff](spambase.arff) | Prepared dataset |
 | [spambase_discretized.arff](spambase_discretized.arff) | Supervised-discretized dataset |
 | [experiment_results.csv](experiment_results.csv) | Full results for all 15 runs |
-| [project_report.pdf](project_report.pdf) | Experiment settings, screenshots, analysis, and conclusions |
 
-To reproduce the experiments, open an ARFF file in [Weka Explorer](https://www.cs.waikato.ac.nz/ml/weka/), set the last attribute as the class, and use 10-fold cross-validation with the classifier settings documented in the report.
+## Reproducing the experiments
+
+Open either ARFF file in [Weka Explorer](https://www.cs.waikato.ac.nz/ml/weka/), select the last attribute as the class, and use 10-fold cross-validation (seed 1). Test SMO with PolyKernel and NormalizedPolyKernel (exponent 1) or RBFKernel (gamma 0.01), with C = 0.1, 1, and 10. For Naïve Bayes, compare supervised discretization on and off; use ZeroR as the baseline. See the CSV for the configurations and results of all runs.
 
 ## Dataset source
 
