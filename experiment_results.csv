@@ -1,0 +1,16 @@
+classifier,dataset,kernel,C,supervised_discretization,recall_spam,precision_spam,f1_spam,accuracy_pct,training_time_seconds,false_positives,false_negatives
+ZeroR,original,,,,0,,,60.60,0.00,0,1813
+NaiveBayes,original,,,false,0.951,0.666,0.784,79.29,0.03,865,88
+NaiveBayes,original,,,true,0.835,0.901,0.866,89.85,0.08,167,300
+SMO,original,PolyKernel,0.1,,0.708,0.898,0.792,85.33,0.03,145,530
+SMO,original,PolyKernel,1,,0.831,0.918,0.872,90.42,0.11,134,307
+SMO,original,PolyKernel,10,,0.882,0.918,0.900,92.26,0.21,142,214
+SMO,original,NormalizedPolyKernel,0.1,,0.873,0.893,0.883,90.87,3.31,189,231
+SMO,original,NormalizedPolyKernel,1,,0.899,0.909,0.904,92.46,3.11,164,183
+SMO,original,NormalizedPolyKernel,10,,0.907,0.909,0.908,92.74,2.67,165,169
+SMO,original,RBFKernel,0.1,,0,,,60.60,37.11,0,1813
+SMO,original,RBFKernel,1,,0.381,0.924,0.540,74.38,25.61,57,1122
+SMO,original,RBFKernel,10,,0.758,0.908,0.826,87.44,5.93,140,438
+ZeroR,pre-discretized,,,,0,,,60.60,0.00,0,1813
+NaiveBayes,pre-discretized,,,true,0.839,0.905,0.871,90.20,0.02,159,292
+SMO,pre-discretized,NormalizedPolyKernel,10,,0.921,0.936,0.928,94.39,1.91,115,143
